@@ -1,0 +1,15 @@
+# Core dependencies
+torch>=1.9.0
+numpy>=1.19.0
+scipy>=1.7.0
+h5py>=3.0.0
+torchdiffeq>=0.2.0
+tqdm>=4.60.0
+
+# Visualization
+matplotlib>=3.4.0
+plotly>=5.0.0  # Optional: for interactive visualization
+
+# Development
+black>=21.0.0  # Optional: code formatting
+pytest>=6.0.0  # Optional: testing
